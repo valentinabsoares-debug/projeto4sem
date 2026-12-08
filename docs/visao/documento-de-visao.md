@@ -24,6 +24,7 @@ Dessa forma, a aplicação busca tornar o processo de organização mais eficien
 
 Objetivo geral:
 - Desenvolver uma aplicação web para auxiliar na organização de sessões de jogos de tabuleiro entre membros de um grupo, controlando eventos, inscrições, limites de participantes, listas de espera e conflitos de horário.
+
 Objetivos específicos:
 - Permitir que membros autorizados do grupo consultem os eventos disponíveis.
 - Permitir que um membro se ofereça como anfitrião e crie uma sessão de jogo.
