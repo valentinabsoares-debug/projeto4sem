@@ -70,7 +70,6 @@
 2. O membro informa o nome do jogo desejado.
 3. O sistema solicita as informações à API externa.
 4. A API retorna os dados disponíveis sobre o jogo.
-5. O sistema apresenta as informações ao membro.
 
 **Fluxos alternativos**
 
@@ -84,7 +83,7 @@
 
 ---
 
-## UC04 – Inscrever-se em evento
+## UC04 – Inscrever-se
 
 - **Atores:** Membro.
 - **Objetivo:** Permitir que um membro solicite participação em um evento de jogo de tabuleiro.
@@ -110,7 +109,8 @@
 
 **Exceções**
 
-- O membro já está inscrito em outro evento no mesmo horário. O sistema impede a inscrição.
+- O membro já está inscrito em outro evento que não tem término antes do começo desse novo evento que ele quer se inscrever. O sistema impede a inscrição.
 - O evento não está mais disponível para inscrição.
 - O sistema não consegue concluir o registro da inscrição e informa o ocorrido ao membro.
+- A pessoa já está inscria nesse mesmo evento.
 
