@@ -39,6 +39,10 @@ Objetivos específicos:
 - Considerar penalidades na definição de prioridade para futuras inscrições.
 - Disponibilizar informações sobre os jogos por meio da integração com uma API externa.
 - Disponibilizar uma interface responsiva e de fácil utilização.
+- Permitir que os membros autorizados busquem eventos por critérios como jogo, data, horário e local.
+- Permitir que anfitriões editem as informações de eventos criados por eles.
+- Permitir que anfitriões excluam eventos criados por eles, respeitando as condições definidas pelo sistema.
+- Permitir que os membros consultem eventos de maneira organizada, utilizando filtros para localizar sessões de interesse.
 
 ## Público-alvo
 
@@ -48,9 +52,9 @@ Objetivos específicos:
 
 ## Stakeholders
 
-- **Membros do grupo:** interessados em consultar eventos disponíveis, participar de sessões e conhecer novos jogos de tabuleiro.
-- **Anfitriões:** responsáveis por propor e organizar sessões, definindo informações como jogo, data, horário, local e quantidade de participantes.
-- **Organizadores do grupo:** interessados em manter a organização das sessões, controlar participantes, reduzir conflitos de horário e acompanhar penalidades.
+- **Membros:** usuários autorizados que desejam consultar eventos, realizar inscrições e participar de sessões.
+- **Anfitriões:** membros responsáveis por criar e organizar sessões, definir suas características e controlar a presença dos participantes.
+- **Organizadores:** responsáveis por acompanhar a organização geral dos eventos, avaliar cancelamentos e confirmar penalidades.
 - **Desenvolvedores:** responsáveis pela implementação, manutenção e disponibilização do sistema.
 
 ## Escopo
@@ -70,6 +74,17 @@ Objetivos específicos:
 - Geração de relatórios consolidados sobre eventos e participações.
 - Disponibilização de informações selecionadas por meio de API REST.
 - Interface responsiva para utilização em diferentes dispositivos.
+- Permitir a criação de contas e a solicitação de acesso ao sistema.
+- Permitir a avaliação e confirmação de cancelamentos justificados ou injustificados.
+- Considerar penalidades na definição da prioridade dos participantes nas listas de espera.
+- Permitir que anfitriões registrem a presença dos participantes por meio de uma lista de chamada.
+- Disponibilizar relatórios consolidados sobre eventos e participações exclusivamente para anfitriões e organizadores.
+- Busca e filtragem de eventos por jogo, data, horário e local.
+- Edição de informações de eventos pelos respectivos anfitriões.
+- Exclusão de eventos pelos respectivos anfitriões, conforme regras estabelecidas.
+- Restrição do acesso à aplicação aos membros autorizados do grupo.
+- Edição de eventos pelos respectivos anfitriões, respeitando o limite mínimo de 12 horas de antecedência.
+- Exclusão de eventos pelos respectivos anfitriões, respeitando o limite mínimo de 12 horas de antecedência.
 
 ## Itens fora do escopo
 
@@ -86,11 +101,17 @@ Custos de comida e decisões sobre o jogo depois que o grupo estiver reunido.
 - FN7 Lista de espera: Registrar interessados quando não houver vagas disponíveis.
 - FN8 Controle de vagas: Impedir que o número máximo de participantes seja ultrapassado.
 - FN9 Controle de conflito: Impedir inscrições em eventos que ocorram no mesmo horário.
-- FN10 Controle do minímo: Identificar se o evento atingiu o número mínimo de participantes.
+- FN10 Controle do mínimo: Identificar se o evento atingiu o número mínimo de participantes.
 - FN11 Penalidade: Registrar penalidades decorrentes de cancelamentos injustificados.
 - FN12 Prioridade: Considerar penalidades na prioridade de futuras inscrições.
 - FN13 Relatórios: Gerar relatórios consolidados sobre eventos e participações.
 - FN14 API REST: Disponibilizar informações selecionadas por meio de uma API própria.
+- FN15 Buscar eventos: Permitir que os membros busquem eventos utilizando critérios como jogo, data, horário e local.
+- FN16 Editar evento: Permitir que o anfitrião responsável edite as informações do evento que criou.
+- FN17 Excluir evento: Permitir que o anfitrião responsável exclua um evento criado por ele, respeitando as regras de participação e organização.
+- FN18 Controle de acesso: Restringir o acesso ao sistema aos membros autorizados do grupo.
+- FN16 Editar evento: Permitir que o anfitrião responsável edite as informações do evento que criou, desde que a alteração seja realizada com pelo menos 12 horas de antecedência do horário de início. Alterações de horário não poderão ser realizadas dentro desse período.
+- FN17 Excluir evento: Permitir que o anfitrião responsável exclua um evento criado por ele, desde que a exclusão seja realizada com pelo menos 12 horas de antecedência do horário de início.
 
 ## Restrições
 
@@ -106,12 +127,15 @@ Custos de comida e decisões sobre o jogo depois que o grupo estiver reunido.
 
 ## Premissas
 
-- Os participantes possuem acesso à Internet para utilizar a aplicação.
-- Os usuários do sistema são membros autorizados do grupo.
+- Qualquer pessoa poderá criar uma conta e solicitar acesso ao sistema.
+- O acesso às funcionalidades dependerá das permissões atribuídas aos usuários.
 - Os membros possuem interesse em participar ou organizar sessões de jogos de tabuleiro.
 - Os anfitriões fornecem informações sobre os eventos que desejam organizar.
 - Os participantes informam corretamente suas inscrições e cancelamentos.
-- A API externa utilizada para consulta de jogos estará disponível para integração durante o desenvolvimento e utilização do sistema.
+- Cancelamentos injustificados dependerão de avaliação e confirmação por alguém responsável.
+- As penalidades poderão influenciar a prioridade dos participantes nas listas de espera.
+- Os anfitriões poderão registrar a presença dos participantes por meio de uma lista de chamada no sistema.
+- A API externa utilizada para consulta de jogos estará disponível para integração.
 - Os usuários possuem dispositivos compatíveis com acesso à aplicação web.
 
 ## Riscos iniciais
