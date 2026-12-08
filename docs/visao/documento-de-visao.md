@@ -43,6 +43,7 @@ Objetivos específicos:
 - Permitir que anfitriões editem as informações de eventos criados por eles.
 - Permitir que anfitriões excluam eventos criados por eles, respeitando as condições definidas pelo sistema.
 - Permitir que os membros consultem eventos de maneira organizada, utilizando filtros para localizar sessões de interesse.
+- Considerar o anfitrião no cálculo da quantidade mínima e máxima de participantes de cada evento.
 
 ## Público-alvo
 
@@ -101,17 +102,15 @@ Custos de comida e decisões sobre o jogo depois que o grupo estiver reunido.
 - FN7 Lista de espera: Registrar interessados quando não houver vagas disponíveis.
 - FN8 Controle de vagas: Impedir que o número máximo de participantes seja ultrapassado.
 - FN9 Controle de conflito: Impedir inscrições em eventos que ocorram no mesmo horário.
-- FN10 Controle do mínimo: Identificar se o evento atingiu o número mínimo de participantes.
-- FN11 Penalidade: Registrar penalidades decorrentes de cancelamentos injustificados.
-- FN12 Prioridade: Considerar penalidades na prioridade de futuras inscrições.
+- FN10 Controle do mínimo: Identificar se o evento atingiu o número mínimo de participantes, considerando o anfitrião na contagem.
+- FN11 Penalidade:  Registrar penalidades decorrentes de cancelamentos injustificados realizados com menos de 12 horas de antecedência do evento. A justificativa deverá ser avaliada e confirmada pelo anfitrião responsável.
+- FN12 Prioridade: Considerar penalidades na definição da prioridade de futuras inscrições.
 - FN13 Relatórios: Gerar relatórios consolidados sobre eventos e participações.
 - FN14 API REST: Disponibilizar informações selecionadas por meio de uma API própria.
 - FN15 Buscar eventos: Permitir que os membros busquem eventos utilizando critérios como jogo, data, horário e local.
-- FN16 Editar evento: Permitir que o anfitrião responsável edite as informações do evento que criou.
-- FN17 Excluir evento: Permitir que o anfitrião responsável exclua um evento criado por ele, respeitando as regras de participação e organização.
-- FN18 Controle de acesso: Restringir o acesso ao sistema aos membros autorizados do grupo.
-- FN16 Editar evento: Permitir que o anfitrião responsável edite as informações do evento que criou, desde que a alteração seja realizada com pelo menos 12 horas de antecedência do horário de início. Alterações de horário não poderão ser realizadas dentro desse período.
+- FN16 Editar evento: Permitir que o anfitrião responsável edite as informações do evento que criou, desde que a alteração seja realizada com pelo menos 12 horas de antecedência do horário de início.
 - FN17 Excluir evento: Permitir que o anfitrião responsável exclua um evento criado por ele, desde que a exclusão seja realizada com pelo menos 12 horas de antecedência do horário de início.
+- FN18 Controle de acesso: Restringir o acesso ao sistema aos membros autorizados do grupo.
 
 ## Restrições
 
@@ -146,13 +145,14 @@ Custos de comida e decisões sobre o jogo depois que o grupo estiver reunido.
 - **Conflitos de horário:** podem comprometer a participação dos membros em diferentes eventos. Mitigação: verificar automaticamente os horários das inscrições.
 - **Problemas de segurança:** podem permitir acesso indevido a informações ou funcionalidades. Mitigação: restringir o acesso a membros autorizados e proteger informações sensíveis.
 - **Indisponibilidade da aplicação:** pode impedir que os membros consultem ou organizem eventos. Mitigação: realizar testes e acompanhar o funcionamento da aplicação durante sua disponibilização.
+- **Equipe reduzida:** caso o desenvolvimento seja realizado por uma única pessoa, a concentração de atividades pode comprometer o andamento e a qualidade do projeto. Mitigação: priorizar funcionalidades essenciais, organizar tarefas e estabelecer etapas de desenvolvimento.
+- **Prazo limitado:** o tempo disponível para desenvolvimento, testes e publicação pode ser insuficiente para concluir todas as funcionalidades previstas. Mitigação: definir prioridades e acompanhar regularmente o progresso do projeto.
 
 ## Critérios de sucesso
 
-- Nunca haver mais participantes inscritos do que o limite máximo definido para o evento.
-- Reduzir a confusão na organização e divisão dos grupos.
-- Garantir o controle adequado das vagas disponíveis e das listas de espera.
+- Nunca haver mais participantes inscritos do que o limite máximo definido para o evento, considerando o anfitrião.
+- Garantir que o controle de vagas e listas de espera respeite os limites mínimo e máximo de participantes.
 - Impedir inscrições simultâneas em eventos com conflito de horário.
+- Garantir que os anfitriões consigam registrar a presença dos participantes.
 - Permitir que os membros consultem e organizem sessões de maneira centralizada.
-- Facilitar o acompanhamento dos eventos e das participações.
-
+- Restringir a edição e exclusão de eventos às regras e aos prazos estabelecidos.
