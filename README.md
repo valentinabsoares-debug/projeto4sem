@@ -303,8 +303,8 @@ Este repositório segue a política de uso de IA da disciplina (semáforo pedag�
 *Preencha de forma honesta. Se não houve uso de IA, declare explicitamente.*
 
 - **Houve uso de IA neste projeto?** [**Sim** / Não]
-- **Ferramentas utilizadas:** ChatGPT
-- **Finalidade:** Revisão de texto, esclarecimento de dúvidas
+- **Ferramentas utilizadas:** ChatGPT, Claude
+- **Finalidade:** Revisão de texto, esclarecimento de dúvidas, localizar erros nos códigos
 - **O que NÃO foi delegado à IA:** Definição do problema, modelagem, implementação das regras de negócio, testes finais
 
 ---
@@ -346,8 +346,13 @@ Use mensagens curtas e no imperativo, por exemplo:
 
 | Versão | Data | Descrição |
 | --- | --- | --- |
-| `0.1.0` | [AAAA-MM-DD] | [Ex.: primeira versão executável / MVP] |
-| `0.0.1` | [AAAA-MM-DD] | [Ex.: estrutura inicial do repositório] |
+| `?.?.?` | [2026-12-08] | versão final pois cheguei no limite de tempo |
+| `?.?.?` | [AAAA-MM-DD] | não marquei os checkpoints, fiz correndo com tentativa e erro ate chegar numa versão final executável |
+| `?.?.?` | [AAAA-MM-DD] | não marquei os checkpoints, fiz correndo com tentativa e erro ate chegar numa versão final executável |
+| `?.?.?` | [AAAA-MM-DD] | não marquei os checkpoints, fiz correndo com tentativa e erro ate chegar numa versão final executável |
+| `?.?.?` | [AAAA-MM-DD] | não marquei os checkpoints, fiz correndo com tentativa e erro ate chegar numa versão final executável |
+| `?.?.?` | [AAAA-MM-DD] | não marquei os checkpoints, fiz correndo com tentativa e erro ate chegar numa versão final executável |
+
 
 ---
 
@@ -375,7 +380,7 @@ Este material destina-se a fins educacionais. Verifique com a disciplina se o c�
 ### Documentação complementar
 
 - Índice da pasta `docs/`: [`docs/README.pdf`](docs/README.pdf)
-- Casos de uso (diagrama + especificações): [`docs/modelagem/casos-de-uso/especificacoes-casos-de-uso.pdf`](docs/modelagem/casos-de-uso/especificacoes-casos-de-uso.pdf)
+- Casos de uso (diagrama + especificações): [`docs/casos-de-uso/mesa_aberta.drawio.png`](docs/casos-de-uso/mesa_aberta.drawio.png)
 - Diagrama de classes: [`docs/modelagem/classes/diagrama-de-classes.pdf`](docs/modelagem/classes/diagrama-de-classes.pdf)
 - Modelo conceitual (ER): [`docs/modelagem/banco-de-dados/diagrama-er.pdf`](docs/modelagem/banco-de-dados/diagrama-er.pdf)
 - Modelo lógico: [`docs/modelagem/banco-de-dados/modelo-logico.pdf`](docs/modelagem/banco-de-dados/modelo-logico.pdf)
