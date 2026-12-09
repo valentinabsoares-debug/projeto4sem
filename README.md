@@ -338,7 +338,7 @@ Este repositório segue a política de uso de IA da disciplina (semáforo pedag�
 
 - **Houve uso de IA neste projeto?** [**Sim** / Não]
 - **Ferramentas utilizadas:** ChatGPT, Claude
-- **Finalidade:** Revisão de texto, esclarecimento de dúvidas, localizar erros nos códigos
+- **Finalidade:** Revisão de texto, esclarecimento de dúvidas, localizar erros nos códigos, esqueleto dos arquivos
 - **O que NÃO foi delegado à IA:** Definição do problema, modelagem, implementação das regras de negócio, testes finais
 - Tentei fazer o que consegui sozinha, contei com o auxilio da IA para minimizar o tempo. Ainda nao consegui entregar tudo mas priorizei o que julguei mais importante
 
