@@ -426,10 +426,10 @@ Este material destina-se a fins educacionais. Verifique com a disciplina se o c�
 
 - Índice da pasta `docs/`: [`docs/README.pdf`](docs/README.pdf)
 - Casos de uso (diagrama + especificações): [`docs/casos-de-uso/mesa_aberta.drawio.png`](docs/casos-de-uso/mesa_aberta.drawio.png)
-- Diagrama de classes: [`docs/modelagem/classes/diagrama-de-classes.pdf`](docs/diagrama-de-classes/diagrama-de-classes.pdf)
-- Modelo conceitual (ER): [`docs/modelagem/banco-de-dados/diagrama-er.pdf`](docs/banco-de-dados/diagrama-er-conceitual.png)
-- Modelo lógico: [`docs/modelagem/banco-de-dados/modelo-logico.pdf`](docs/banco-de-dados/diagrama-modelo-logico.png)
-- Apresentação: [`docs/apresentacao.pdf`](docs/)
+- Diagrama de classes: [`docs/diagrama-de-classes/mesa_aberta_class.drawio.pdf`](docs/diagrama-de-classes/mesa_aberta_class.drawio.pdf)
+- Modelo conceitual (ER): [`docs/banco-de-dados/diagrama-er-conceitual.png`](docs/banco-de-dados/diagrama-er-conceitual.png)
+- Modelo lógico: [`docs/banco-de-dados/diagrama-modelo-logico.png`](docs/banco-de-dados/diagrama-modelo-logico.png)
+- Apresentação: [`docs/visao/documento-de-visao.md`](docs/visao/documento-de-visao.md)
 
 ### Referências
 
