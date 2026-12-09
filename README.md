@@ -154,11 +154,8 @@ A aplicação também deverá considerar penalidades para participantes que conf
 
 | Método | Rota | Descrição |
 | --- | --- | --- |
-| `POST` | `/api/[recurso]` | [Ex.: criar um registro] |
-| `GET` | `/api/[recurso]` | [Ex.: listar registros] |
-| `GET` | `/api/[recurso]/{id}` | [Ex.: obter um registro] |
-| `PUT` | `/api/[recurso]/{id}` | [Ex.: atualizar um registro] |
-| `DELETE` | `/api/[recurso]/{id}` | [Ex.: remover um registro] |
+| `GET` | `/api/eventos/` | Lista eventos em JSON |
+| `GET` | `/api/eventos/?jogo=nome` | Busca eventos pelo nome do jogo |
 
 Documentação completa da API: [link para Swagger, Postman ou `docs/api.md`]
 
