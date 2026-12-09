@@ -1,0 +1,5 @@
+<!doctype html><html lang="pt-br"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Mesa Aberta</title></head><body>
+<nav><a href="/">Eventos</a> | <a href="/eventos/novo/">Criar evento</a> | <a href="/jogos/">Buscar jogo (API externa)</a> | <a href="/relatorio/">Relatório</a> | <a href="/api/eventos/">API JSON</a>
+{% if user.is_authenticated %}| {{ user.username }} <form method="post" action="/logout/" style="display:inline">{% csrf_token %}<button>Sair</button></form>{% endif %}</nav><hr>
+{% for message in messages %}<p>{{ message }}</p>{% endfor %}
+{% block content %}{% endblock %}</body></html>

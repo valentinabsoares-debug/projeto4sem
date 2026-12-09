@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block content %}<h1>Entrar - Mesa Aberta</h1><form method="post">{% csrf_token %}{{ form.as_p }}<button type="submit">Entrar</button></form><p>Contas de demonstração são criadas pelo administrador em /admin/.</p>{% endblock %}
