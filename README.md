@@ -115,7 +115,7 @@ A aplicação também deverá considerar penalidades para participantes que conf
 | [Login] | [Acesso ao sistema com e-mail e senha] |
 | [Painel] | [Visão geral das reservas do dia] |
 
-**Vídeo / protótipo:** [URL do YouTube, Loom ou Figma]
+**Vídeo / protótipo:** [[URL do YouTube, Loom ou Figma]](https://drive.google.com/file/d/1Kiyr7gQ5C4smB6lFLyI4P0P8chzJoME9/view?usp=sharing)
 
 ---
 
