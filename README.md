@@ -125,13 +125,13 @@ A aplicação também deverá considerar penalidades para participantes que conf
 
 | Camada | Tecnologia | Versão |
 | --- | --- | --- |
-| Linguagem | [Ex.: Python, Java, TypeScript] | [Ex.: 3.12] |
-| Frontend | [Ex.: HTML, CSS, React] | [Ex.: 18] |
-| Backend | [Ex.: Flask, Spring Boot, Node.js] | [Ex.: 3.x] |
-| Banco de dados | [Ex.: PostgreSQL, SQLite, MongoDB] | [Ex.: 16] |
+| Linguagem | Python | [Ex.: 3.12] |
+| Frontend | HTML | [Ex.: 18] |
+| Backend | Django,Django REST Framework | [Ex.: 3.x] |
+| Banco de dados | SQLite | [Ex.: 16] |
 | Testes | [Ex.: pytest, JUnit, Jest] | [Ex.: 8] |
 | Infraestrutura | [Ex.: Docker, GitHub Actions] | — |
-| Outras ferramentas | [Ex.: Git, Figma, Postman] | — |
+| Outras ferramentas | BoardGameGeek XML API | — |
 
 ---
 
@@ -221,37 +221,71 @@ Documentação completa da API: [link para Swagger, Postman ou `docs/api.md`]
 
 ### Pré-requisitos
 
-- [Ex.: Git]
-- [Ex.: Python 3.12+]
-- [Ex.: Node.js 20+]
-- [Ex.: Docker]
+- Python 3.10 ou superior.
+- Conexão com a Internet para consulta à API externa.
 
 ### Instalação e execução
 
+Clone o repositório:
+
 ```bash
-# 1. Clonar o repositório
-git clone [URL_DO_REPOSITORIO]
-cd [NOME_DA_PASTA]
-
-# 2. Instalar dependências
-[comando de instalação]
-
-# 3. Configurar variáveis de ambiente
-cp .env.example .env
-# edite o arquivo .env com as credenciais locais
-
-# 4. Executar a aplicação
-[comando de execução]
+git clone https://github.com/valentinabsoares-debug/projeto4sem.git
+cd projeto4sem
 ```
+
+Crie e ative o ambiente virtual:
+
+```bash
+py -m venv .venv
+.venv\Scripts\activate
+```
+
+Instale as dependências:
+
+```bash
+pip install -r requirements.txt
+```
+
+Configure o banco de dados:
+
+```bash
+python manage.py migrate
+```
+
+Crie um usuário administrador:
+
+```bash
+python manage.py createsuperuser
+```
+
+Inicie o servidor:
+
+```bash
+python manage.py runserver
+```
+
+Acesse:
+
+http://127.0.0.1:8000
 
 **Acesso local:** [Ex.: http://localhost:3000]
 
-### Implantação (quando houver)
+## Administração
 
-- **Ambiente:** [Ex.: Render, Railway, Vercel, servidor da instituição]
-- **URL de produção:** [https://...]
-- **Observações:** [Ex.: é necessário configurar as variáveis de ambiente no painel do provedor]
+O painel administrativo está disponível em:
 
+http://127.0.0.1:8000/admin/
+
+Entre com o usuário criado pelo comando `createsuperuser`.
+
+Por meio do painel, é possível cadastrar usuários de demonstração para testar a aplicação.
+
+## API
+
+| Método | Endpoint | Descrição |
+|---|---|---|
+| GET | `/api/eventos/` | Lista eventos em JSON |
+| GET | `/api/eventos/?jogo=nome` | Busca eventos pelo nome do jogo |
 ---
 
 ## 9. Configuração
@@ -306,6 +340,7 @@ Este repositório segue a política de uso de IA da disciplina (semáforo pedag�
 - **Ferramentas utilizadas:** ChatGPT, Claude
 - **Finalidade:** Revisão de texto, esclarecimento de dúvidas, localizar erros nos códigos
 - **O que NÃO foi delegado à IA:** Definição do problema, modelagem, implementação das regras de negócio, testes finais
+- Tentei fazer o que consegui sozinha, contei com o auxilio da IA para minimizar o tempo. Ainda nao consegui entregar tudo mas priorizei o que julguei mais importante
 
 ---
 
@@ -360,8 +395,19 @@ Use mensagens curtas e no imperativo, por exemplo:
 
 ### Problemas conhecidos
 
-- [Ex.: a recuperação de senha ainda não envia e-mail]
-- [Ex.: o layout quebra em telas menores que 360 px]
+- O sistema não possui implementação completa de avaliação de justificativas e aplicação de penalidades.
+- A prioridade da lista de espera por penalidades não está completamente implementada.
+- Não existe fluxo de solicitação de acesso; os usuários são cadastrados administrativamente.
+- Os relatórios são simples e podem ser impressos pelo navegador.
+- A consulta à BoardGameGeek depende da disponibilidade da API externa.
+- A aplicação foi preparada para demonstração local, não para produção.
+
+## Segurança
+
+- Não versionar o banco de dados local (`db.sqlite3`).
+- Não versionar o ambiente virtual (`.venv`).
+- Não armazenar senhas, tokens ou chaves de API no repositório.
+- Configurações sensíveis devem ser fornecidas por variáveis de ambiente.
 
 ### Roadmap
 
@@ -373,7 +419,9 @@ Use mensagens curtas e no imperativo, por exemplo:
 
 ## 15. Licença, referências e contato
 
-**Licença:** [Ex.: uso exclusivamente acadêmico / MIT / outro]
+**Licença:** Uso exclusivamente acadêmico
+
+Projeto desenvolvido para fins acadêmicos no âmbito da disciplina de Desenvolvimento Web do UniCEUB.
 
 Este material destina-se a fins educacionais. Verifique com a disciplina se o código pode ser reutilizado fora do curso.
 
@@ -381,9 +429,9 @@ Este material destina-se a fins educacionais. Verifique com a disciplina se o c�
 
 - Índice da pasta `docs/`: [`docs/README.pdf`](docs/README.pdf)
 - Casos de uso (diagrama + especificações): [`docs/casos-de-uso/mesa_aberta.drawio.png`](docs/casos-de-uso/mesa_aberta.drawio.png)
-- Diagrama de classes: [`docs/modelagem/classes/diagrama-de-classes.pdf`](docs/modelagem/classes/diagrama-de-classes.pdf)
-- Modelo conceitual (ER): [`docs/modelagem/banco-de-dados/diagrama-er.pdf`](docs/modelagem/banco-de-dados/diagrama-er.pdf)
-- Modelo lógico: [`docs/modelagem/banco-de-dados/modelo-logico.pdf`](docs/modelagem/banco-de-dados/modelo-logico.pdf)
+- Diagrama de classes: [`docs/modelagem/classes/diagrama-de-classes.pdf`](docs/diagrama-de-classes/diagrama-de-classes.pdf)
+- Modelo conceitual (ER): [`docs/modelagem/banco-de-dados/diagrama-er.pdf`](docs/banco-de-dados/diagrama-er-conceitual.png)
+- Modelo lógico: [`docs/modelagem/banco-de-dados/modelo-logico.pdf`](docs/banco-de-dados/diagrama-modelo-logico.png)
 - Apresentação: [`docs/apresentacao.pdf`](docs/)
 
 ### Referências
