@@ -1,17 +1,12 @@
 # Modelo de Dados
 
-> As linhas com ">" são orientações. Escreva com suas palavras e apague-as antes de entregar.
-
 ## Diagrama
 
-> Use dbdiagram.io ou brModelo. Salve o código/arquivo editável e um PNG.
-> Pergunte: que "coisas" o sistema precisa guardar? Como se ligam (1 para N, N para N)?
-
-![Diagrama ER](diagrama-er.png)
+![Diagrama ER](diagrama-er-conceitual.png)
+![Diagrama Logico](diagrama-modelo-logico.png)
 
 ## Tabelas
 
-> Uma tabela destas para cada entidade.
 
 ### (nome)
 
@@ -21,9 +16,6 @@
 
 ## Cardinalidades
 
-> Escreva cada relação em uma frase.
 
 ## Restrições
-
-> Ex. a pensar: a mesma pessoa pode se inscrever duas vezes no mesmo evento?
 
